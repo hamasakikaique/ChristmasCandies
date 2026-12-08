@@ -1,0 +1,251 @@
+:root {
+  --vermelho-natal: #8b1e24;
+  --vermelho-escuro: #681419;
+  --verde-pinho: #1f5c3e;
+  --dourado: #c59b27;
+  --fundo: #fbf8f3;
+  --card: #ffffff;
+  --texto: #1f2937;
+  --mutado: #6b7280;
+  --borda: #e5dfd5;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--fundo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.topo {
+  background: linear-gradient(135deg, var(--vermelho-natal), var(--vermelho-escuro));
+  color: #ffffff;
+  padding: 18px 0;
+  border-bottom: 4px solid var(--dourado);
+}
+
+.topo-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.subtitulo {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.menu {
+  display: flex;
+  gap: 16px;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.secao {
+  margin: 36px 0;
+}
+
+.secao h2 {
+  color: var(--vermelho-natal);
+  margin-bottom: 6px;
+}
+
+.descricao-secao {
+  color: var(--mutado);
+  margin-bottom: 18px;
+}
+
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+}
+
+.produto-card {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.produto-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: var(--verde-pinho);
+  background: #e6f2ec;
+  padding: 3px 8px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.produto-preco {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--vermelho-natal);
+  margin-top: 6px;
+}
+
+.controle-qtd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--borda);
+  padding-top: 10px;
+}
+
+.controle-qtd input {
+  width: 68px;
+  padding: 6px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  text-align: center;
+  font-size: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.grid-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.campo label {
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea,
+.consulta-form input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+
+.box-fake {
+  background: #fff8e7;
+  border: 1px dashed var(--dourado);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  font-size: 0.9rem;
+}
+
+.resumo-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.15rem;
+  padding: 12px 0;
+  border-top: 1px solid var(--borda);
+  margin-bottom: 14px;
+}
+
+.btn-primario {
+  background: var(--verde-pinho);
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-primario:hover {
+  opacity: 0.92;
+}
+
+.aviso-teste {
+  margin-top: 10px;
+  font-size: 0.82rem;
+  color: var(--mutado);
+}
+
+.resultado-box {
+  margin-top: 16px;
+  background: #ffffff;
+  border-left: 5px solid var(--verde-pinho);
+  border-top: 1px solid var(--borda);
+  border-right: 1px solid var(--borda);
+  border-bottom: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.resultado-erro {
+  border-left-color: var(--vermelho-natal);
+}
+
+.oculto {
+  display: none;
+}
+
+.consulta-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.consulta-form input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.rodape {
+  background: #f1ece3;
+  border-top: 1px solid var(--borda);
+  padding: 18px 0;
+  text-align: center;
+  color: var(--mutado);
+  font-size: 0.88rem;
+}
