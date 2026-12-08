@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encanto Natalino — Loja de Doces Natalinos (Teste)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-flex">
+      <div>
+        <h1>Encanto Natalino</h1>
+        <p class="subtitulo">Encomendas de Doces Natalinos • Ambiente de Teste Acadêmico</p>
+      </div>
+      <nav class="menu">
+        <a href="#vitrine">Doces</a>
+        <a href="#encomenda">Fazer Pedido</a>
+        <a href="#consultar">Consultar Pedido</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Vitrine -->
+    <section id="vitrine" class="secao">
+      <h2>Vitrine de Doces Natalinos</h2>
+      <p class="descricao-secao">Escolha as quantidades desejadas para montar sua encomenda.</p>
+      <div id="lista-produtos" class="grid-produtos"></div>
+    </section>
+
+    <!-- Formulário de encomenda e pagamento fake -->
+    <section id="encomenda" class="secao">
+      <h2>Finalizar Encomenda</h2>
+      <form id="form-pedido" class="card">
+        <div class="grid-form">
+          <div class="campo">
+            <label for="cliente-nome">Nome completo *</label>
+            <input type="text" id="cliente-nome" name="clienteNome" required placeholder="Ex.: Mariana Souza" />
+          </div>
+
+          <div class="campo">
+            <label for="cliente-contato">Telefone / WhatsApp *</label>
+            <input type="text" id="cliente-contato" name="clienteContato" required placeholder="Ex.: (19) 99999-0000" />
+          </div>
+
+          <div class="campo">
+            <label for="data-entrega">Data desejada *</label>
+            <input type="date" id="data-entrega" name="dataEntrega" required />
+          </div>
+
+          <div class="campo">
+            <label for="metodo-pagamento">Forma de pagamento (simulação de teste) *</label>
+            <select id="metodo-pagamento" name="metodoPagamento" required>
+              <option value="Pix (Teste)">Pix — Simulação de Teste</option>
+              <option value="Cartão de Crédito (Teste)">Cartão de Crédito — Simulação de Teste</option>
+              <option value="Na Retirada (Teste)">Na Retirada — Simulação de Teste</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Painel visual de pagamento fake -->
+        <div id="painel-pagamento-fake" class="box-fake"></div>
+
+        <div class="campo">
+          <label for="observacoes">Observações (opcional)</label>
+          <textarea id="observacoes" name="observacoes" rows="2" placeholder="Ex.: embalagens separadas para presente"></textarea>
+        </div>
+
+        <div class="resumo-total">
+          <span>Total da encomenda:</span>
+          <strong id="valor-total">R$ 0,00</strong>
+        </div>
+
+        <button type="submit" class="btn-primario">Confirmar Pedido (Simulação)</button>
+        <p class="aviso-teste">
+          Aviso: este site é uma simulação para fins de teste. Nenhuma cobrança real é efetuada e nenhum dado sensível deve ser inserido.
+        </p>
+      </form>
+
+      <div id="resultado-pedido" class="resultado-box oculto"></div>
+    </section>
+
+    <!-- Consulta de pedido -->
+    <section id="consultar" class="secao">
+      <h2>Consultar Pedido</h2>
+      <p class="descricao-secao">
+        Digite o código do pedido para acompanhar o status e o pagamento simulado.
+        Códigos de exemplo para testar: <strong>NAT-1001</strong> e <strong>NAT-1002</strong>.
+      </p>
+
+      <form id="form-consulta" class="card consulta-form">
+        <input
+          type="text"
+          id="codigo-consulta"
+          placeholder="Ex.: NAT-1001"
+          aria-label="Código do pedido"
+          required
+        />
+        <button type="submit" class="btn-primario">Consultar</button>
+      </form>
+
+      <div id="resultado-consulta" class="resultado-box oculto"></div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto Transdisciplinar — Loja de Doces Natalinos (Simulação de Teste)</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
